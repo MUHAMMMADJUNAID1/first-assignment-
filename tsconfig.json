@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    // ... other compiler options
+    "jsx": "react-jsx", // or "react" if you are using an older React version or need it for other reasons
+    "target": "ESNext",
+    "module": "ESNext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "node"
+  },
+  "include": ["src"] // Ensure your source files are included
+}
